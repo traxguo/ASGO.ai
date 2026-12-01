@@ -4,12 +4,12 @@
  "base_usdt": 10000.0,
  "risk_per_trade": 0.0025,
  "fitil_risk_unit": 0.04,
- "last_event": "2026-11-30T09:00:00+00:00",
- "equity": 9908.22,
- "return_pct": -0.918,
+ "last_event": "2026-11-30T17:00:00+00:00",
+ "equity": 9883.12,
+ "return_pct": -1.169,
  "max_dd_pct": 2.282,
- "trades_closed": 34,
- "trades_open": 1,
+ "trades_closed": 35,
+ "trades_open": 0,
  "wins": 12,
  "by_strategy": {
   "Fitil": {
@@ -37,10 +37,10 @@
    "pnl_usdt": -158.71
   },
   "Aslan NAS": {
-   "closed": 3,
-   "open": 1,
+   "closed": 4,
+   "open": 0,
    "wins": 1,
-   "pnl_usdt": -1.06
+   "pnl_usdt": -26.15
   }
  },
  "curve": [
@@ -183,17 +183,12 @@
   {
    "t": "2026-11-20T09:15:00+00:00",
    "eq": 9908.22
-  }
- ],
- "open": [
+  },
   {
-   "strategy": "Aslan NAS",
-   "symbol": "NASDAQ",
-   "side": "short",
-   "entry_time": "2026-11-30T09:00:00+00:00",
-   "unit": "R",
-   "equity_at_entry": 9908.22
+   "t": "2026-11-30T17:00:00+00:00",
+   "eq": 9883.12
   }
  ],
+ "open": [],
  "note": "Sadece kayıtlı işlemler toplanır; emir yok. Açık işlemler kasaya kapanınca yazılır."
 }
