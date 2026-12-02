@@ -4,11 +4,11 @@
  "base_usdt": 10000.0,
  "risk_per_trade": 0.0025,
  "fitil_risk_unit": 0.04,
- "last_event": "2026-11-30T17:00:00+00:00",
- "equity": 9883.12,
- "return_pct": -1.169,
+ "last_event": "2026-12-01T11:00:00+00:00",
+ "equity": 9858.07,
+ "return_pct": -1.419,
  "max_dd_pct": 2.282,
- "trades_closed": 35,
+ "trades_closed": 36,
  "trades_open": 0,
  "wins": 12,
  "by_strategy": {
@@ -37,10 +37,10 @@
    "pnl_usdt": -158.71
   },
   "Aslan NAS": {
-   "closed": 4,
+   "closed": 5,
    "open": 0,
    "wins": 1,
-   "pnl_usdt": -26.15
+   "pnl_usdt": -51.2
   }
  },
  "curve": [
@@ -187,6 +187,10 @@
   {
    "t": "2026-11-30T17:00:00+00:00",
    "eq": 9883.12
+  },
+  {
+   "t": "2026-12-01T11:00:00+00:00",
+   "eq": 9858.07
   }
  ],
  "open": [],
