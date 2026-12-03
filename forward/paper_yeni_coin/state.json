@@ -24,9 +24,12 @@
    "entry": 61.96,
    "stop": 86.744,
    "notional": 250.0,
-   "why": "open",
-   "exit_day": null,
-   "exit": null
+   "why": "time",
+   "exit_day": "2026-12-02",
+   "exit": 62.52,
+   "funding_pct": 0.201,
+   "ret_pct": -0.903,
+   "pnl_usdt": -2.26
   },
   {
    "symbol": "CCJUSDT",
@@ -36,9 +39,12 @@
    "entry": 62.76,
    "stop": 87.86399999999999,
    "notional": 250.0,
-   "why": "open",
-   "exit_day": null,
-   "exit": null
+   "why": "time",
+   "exit_day": "2026-12-02",
+   "exit": 67.06,
+   "funding_pct": 0.003,
+   "ret_pct": -7.048,
+   "pnl_usdt": -17.62
   },
   {
    "symbol": "ETNUSDT",
@@ -48,9 +54,12 @@
    "entry": 338.7,
    "stop": 474.17999999999995,
    "notional": 250.0,
-   "why": "open",
-   "exit_day": null,
-   "exit": null
+   "why": "time",
+   "exit_day": "2026-12-02",
+   "exit": 349.51,
+   "funding_pct": -0.276,
+   "ret_pct": -3.668,
+   "pnl_usdt": -9.17
   },
   {
    "symbol": "IBITUSDT",
@@ -60,9 +69,12 @@
    "entry": 35.587,
    "stop": 49.8218,
    "notional": 250.0,
-   "why": "open",
-   "exit_day": null,
-   "exit": null
+   "why": "time",
+   "exit_day": "2026-12-02",
+   "exit": 33.38,
+   "funding_pct": -0.023,
+   "ret_pct": 5.979,
+   "pnl_usdt": 14.95
   },
   {
    "symbol": "IGVUSDT",
@@ -72,9 +84,12 @@
    "entry": 97.48,
    "stop": 136.472,
    "notional": 250.0,
-   "why": "open",
-   "exit_day": null,
-   "exit": null
+   "why": "time",
+   "exit_day": "2026-12-02",
+   "exit": 99.02,
+   "funding_pct": 0.0,
+   "ret_pct": -1.78,
+   "pnl_usdt": -4.45
   },
   {
    "symbol": "SOXXUSDT",
@@ -84,9 +99,12 @@
    "entry": 143.26,
    "stop": 200.56399999999996,
    "notional": 250.0,
-   "why": "open",
-   "exit_day": null,
-   "exit": null
+   "why": "time",
+   "exit_day": "2026-12-02",
+   "exit": 139.42,
+   "funding_pct": 0.108,
+   "ret_pct": 2.588,
+   "pnl_usdt": 6.47
   },
   {
    "symbol": "AMDLUSDT",
@@ -145,7 +163,7 @@
    "exit": null
   }
  ],
- "equity": 9975.65,
+ "equity": 9963.57,
  "pending": [],
  "known": [
   "0GUSDT",
@@ -1084,5 +1102,5 @@
   "\u725b\u6765USDT",
   "\u9f99\u867eUSDT"
  ],
- "last_run": "2026-12-02T03:00:49.341868+00:00"
+ "last_run": "2026-12-03T07:48:46.531980+00:00"
 }
