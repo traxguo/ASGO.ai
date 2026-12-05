@@ -338,8 +338,34 @@
    "ret_pct": 0.177,
    "pnl_usdt": 3.6,
    "size": 2042.1619999999998
+  },
+  {
+   "pair": "COMP/USDT:USDT",
+   "mode": "derin",
+   "hour": "2026-12-05T00:00:00+00:00",
+   "limit_price": 13.303200000000002,
+   "fill_time": "2026-12-05T00:15:00+00:00",
+   "entry": 13.303200000000002,
+   "exit_time": "2026-12-05T00:45:00+00:00",
+   "exit": 12.771072000000002,
+   "ret_pct": -4.13,
+   "pnl_usdt": -84.37,
+   "size": 2042.882
+  },
+  {
+   "pair": "ALGO/USDT:USDT",
+   "mode": "fitil",
+   "hour": "2026-12-05T00:00:00+00:00",
+   "limit_price": 0.09715649999999999,
+   "fill_time": "2026-12-05T01:00:00+00:00",
+   "entry": 0.09715649999999999,
+   "exit_time": null,
+   "exit": null,
+   "ret_pct": null,
+   "pnl_usdt": null,
+   "size": 2042.882
   }
  ],
- "equity": 10214.41,
- "done_until": "2026-12-05T00:00:00+00:00"
+ "equity": 10130.04,
+ "done_until": "2026-12-05T01:00:00+00:00"
 }
