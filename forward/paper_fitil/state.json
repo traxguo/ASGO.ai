@@ -377,8 +377,21 @@
    "ret_pct": 10.396,
    "pnl_usdt": 213.47,
    "size": 2053.3720000000003
+  },
+  {
+   "pair": "ALGO/USDT:USDT",
+   "mode": "fitil",
+   "hour": "2026-12-06T16:00:00+00:00",
+   "limit_price": 0.13289549999999997,
+   "fill_time": "2026-12-06T16:30:00+00:00",
+   "entry": 0.13289549999999997,
+   "exit_time": null,
+   "exit": null,
+   "ret_pct": null,
+   "pnl_usdt": null,
+   "size": 2096.066
   }
  ],
  "equity": 10480.33,
- "done_until": "2026-12-06T16:00:00+00:00"
+ "done_until": "2026-12-06T17:00:00+00:00"
 }
