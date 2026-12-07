@@ -4,19 +4,19 @@
  "base_usdt": 10000.0,
  "risk_per_trade": 0.0025,
  "fitil_risk_unit": 0.04,
- "last_event": "2026-12-06T16:30:00+00:00",
- "equity": 9963.17,
- "return_pct": -0.368,
+ "last_event": "2026-12-06T19:45:00+00:00",
+ "equity": 9954.41,
+ "return_pct": -0.456,
  "max_dd_pct": 2.282,
- "trades_closed": 42,
- "trades_open": 1,
+ "trades_closed": 43,
+ "trades_open": 0,
  "wins": 16,
  "by_strategy": {
   "Fitil": {
-   "closed": 21,
-   "open": 1,
+   "closed": 22,
+   "open": 0,
    "wins": 8,
-   "pnl_usdt": -13.02
+   "pnl_usdt": -21.78
   },
   "Derin Fitil": {
    "closed": 8,
@@ -215,17 +215,12 @@
   {
    "t": "2026-12-05T21:45:00+00:00",
    "eq": 9963.17
-  }
- ],
- "open": [
+  },
   {
-   "strategy": "Fitil",
-   "symbol": "ALGO",
-   "side": "long",
-   "entry_time": "2026-12-06T16:30:00+00:00",
-   "unit": "%",
-   "equity_at_entry": 9963.17
+   "t": "2026-12-06T19:45:00+00:00",
+   "eq": 9954.41
   }
  ],
+ "open": [],
  "note": "Sadece kayıtlı işlemler toplanır; emir yok. Açık işlemler kasaya kapanınca yazılır."
 }
