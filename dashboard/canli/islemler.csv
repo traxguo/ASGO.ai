@@ -71,3 +71,8 @@ Derin Fitil,kâğıt (gerçek fiyat),long,COMP,2026-12-05 00:15,13.3032000000000
 Fitil Avcısı,kâğıt (gerçek fiyat),long,ALGO,2026-12-05 01:00,0.09715649999999999,2026-12-05 04:15,0.10379,6.70,%,136.82,kapandı,,,,
 Fitil Avcısı,kâğıt (gerçek fiyat),long,ALGO,2026-12-05 18:30,0.12122949999999999,2026-12-05 21:45,0.13399,10.40,%,213.47,kapandı,,,,
 Fitil Avcısı,kâğıt (gerçek fiyat),long,ALGO,2026-12-06 16:30,0.13289549999999997,2026-12-06 19:45,0.1312,-1.41,%,-29.47,kapandı,,,,
+Yeni Coin Short,kâğıt (gerçek fiyat),short,ANDD,2026-12-09 00:00,7.566,,,,%,,açık,open,,,
+Yeni Coin Short,kâğıt (gerçek fiyat),short,ANUU,2026-12-09 00:00,23.107,,,,%,,açık,open,,,
+Yeni Coin Short,kâğıt (gerçek fiyat),short,DAMD,2026-12-09 00:00,11.013,,,,%,,açık,open,,,
+Yeni Coin Short,kâğıt (gerçek fiyat),short,NVD,2026-12-09 00:00,6.001,,,,%,,açık,open,,,
+Aslan Nasdaq,kâğıt (gerçek fiyat),short,NASDAQ,2026-12-10 01:00,26807,2026-12-10 01:00,26324.25,1.99,R,198.90,kapandı,hedef,,,
