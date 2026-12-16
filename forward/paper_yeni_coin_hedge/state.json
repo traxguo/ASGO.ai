@@ -120,27 +120,42 @@
    "entry_day": "2026-12-11",
    "why": "skipped",
    "note": "not in top 100 by volume"
-  }
- ],
- "equity": 10000.0,
- "pending": [
+  },
   {
    "symbol": "ANDDUSDT",
-   "listed": "2026-12-08"
+   "listed": "2026-12-08",
+   "pair": "ANDD/USDT:USDT",
+   "entry_day": "2026-12-16",
+   "why": "skipped",
+   "note": "not in top 100 by volume"
   },
   {
    "symbol": "ANUUUSDT",
-   "listed": "2026-12-08"
+   "listed": "2026-12-08",
+   "pair": "ANUU/USDT:USDT",
+   "entry_day": "2026-12-16",
+   "why": "skipped",
+   "note": "not in top 100 by volume"
   },
   {
    "symbol": "DAMDUSDT",
-   "listed": "2026-12-08"
+   "listed": "2026-12-08",
+   "pair": "DAMD/USDT:USDT",
+   "entry_day": "2026-12-16",
+   "why": "skipped",
+   "note": "not in top 100 by volume"
   },
   {
    "symbol": "NVDUSDT",
-   "listed": "2026-12-08"
+   "listed": "2026-12-08",
+   "pair": "NVD/USDT:USDT",
+   "entry_day": "2026-12-16",
+   "why": "skipped",
+   "note": "not in top 100 by volume"
   }
  ],
+ "equity": 10000.0,
+ "pending": [],
  "known": [
   "0GUSDT",
   "1000000BOBUSDT",
@@ -1085,5 +1100,5 @@
   "\u725b\u6765USDT",
   "\u9f99\u867eUSDT"
  ],
- "last_run": "2026-12-15T02:09:31.211916+00:00"
+ "last_run": "2026-12-16T02:28:42.911720+00:00"
 }
