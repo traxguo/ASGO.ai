@@ -1,15 +1,15 @@
 # ASGO Portföy — kâğıt takip (emir yok)
 
-Tek kasa 10,000 USDT, işlem başı risk %0.25, başlangıç 2026-10-01. Son olay: 2026-12-18 19:00 UTC.
+Tek kasa 10,000 USDT, işlem başı risk %0.25, başlangıç 2026-10-01. Son olay: 2026-12-18 19:15 UTC.
 
-- **Kasa:** 9,978.43 USDT (-0.22%)
+- **Kasa:** 9,942.03 USDT (-0.58%)
 - **En büyük düşüş (kapanan işlemlerle):** %2.28
-- **İşlem:** 45 kapandı (17 kazanan), 1 açık
+- **İşlem:** 46 kapandı (17 kazanan), 0 açık
 
 | Strateji | Kapanan | Kazanan | Açık | Katkı (USDT) |
 |---|---|---|---|---|
 | Fitil Avcısı (kâğıt) | 22 | 8 | 0 | -21.78 |
-| Derin Fitil (kâğıt) | 8 | 6 | 1 | +162.18 |
+| Derin Fitil (kâğıt) | 9 | 6 | 0 | +125.78 |
 | Dalga (demo) | 0 | 0 | 0 | +0.00 |
 | Pusula v2 (kâğıt) | 6 | 0 | 0 | -158.71 |
 | Aslan Nasdaq (kâğıt, donuk) | 9 | 3 | 0 | -3.25 |
