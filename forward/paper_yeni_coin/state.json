@@ -218,9 +218,12 @@
    "entry": 23.107,
    "stop": 32.349799999999995,
    "notional": 249.25,
-   "why": "open",
-   "exit_day": null,
-   "exit": null
+   "why": "stop",
+   "exit_day": "2026-12-17",
+   "exit": 32.44684939999999,
+   "funding_pct": -0.398,
+   "ret_pct": -41.018,
+   "pnl_usdt": -102.24
   },
   {
    "symbol": "DAMDUSDT",
@@ -245,9 +248,57 @@
    "why": "open",
    "exit_day": null,
    "exit": null
+  },
+  {
+   "symbol": "FTNTUSDT",
+   "listed": "2026-12-17",
+   "pair": "FTNT/USDT:USDT",
+   "entry_day": "2026-12-18",
+   "entry": 179.61,
+   "stop": 251.454,
+   "notional": 250.04,
+   "why": "open",
+   "exit_day": null,
+   "exit": null
+  },
+  {
+   "symbol": "IVVUSDT",
+   "listed": "2026-12-17",
+   "pair": null,
+   "entry_day": "2026-12-18",
+   "why": "skipped",
+   "note": "not on Bitget"
+  },
+  {
+   "symbol": "JDUSDT",
+   "listed": "2026-12-17",
+   "pair": "JD/USDT:USDT",
+   "entry_day": "2026-12-18",
+   "entry": 26.45,
+   "stop": 37.029999999999994,
+   "notional": 250.04,
+   "why": "open",
+   "exit_day": null,
+   "exit": null
+  },
+  {
+   "symbol": "RBLXUSDT",
+   "listed": "2026-12-17",
+   "pair": null,
+   "entry_day": "2026-12-18",
+   "why": "skipped",
+   "note": "not on Bitget"
+  },
+  {
+   "symbol": "TSMCUSDT",
+   "listed": "2026-12-17",
+   "pair": null,
+   "entry_day": "2026-12-18",
+   "why": "skipped",
+   "note": "not on Bitget"
   }
  ],
- "equity": 10001.54,
+ "equity": 9899.3,
  "pending": [],
  "known": [
   "0GUSDT",
@@ -595,6 +646,7 @@
   "FRHCUSDT",
   "FRONTUSDT",
   "FTMUSDT",
+  "FTNTUSDT",
   "FTTUSDT",
   "FUNUSDT",
   "FUSDT",
@@ -690,9 +742,11 @@
   "IRENUSDT",
   "IRUSDT",
   "IRYSUSDT",
+  "IVVUSDT",
   "IWMUSDT",
   "JASMYUSDT",
   "JCTUSDT",
+  "JDUSDT",
   "JELLYJELLYUSDT",
   "JNJUSDT",
   "JOEUSDT",
@@ -925,6 +979,7 @@
   "RAVEUSDT",
   "RAYSOLUSDT",
   "RAYUSDT",
+  "RBLXUSDT",
   "RDDTUSDT",
   "RDNTUSDT",
   "RDWUSDT",
@@ -1079,6 +1134,7 @@
   "TRXUSDT",
   "TSLAUSDT",
   "TSLLUSDT",
+  "TSMCUSDT",
   "TSMUSDT",
   "TSTUSDT",
   "TTWOUSDT",
@@ -1193,5 +1249,5 @@
   "\u725b\u6765USDT",
   "\u9f99\u867eUSDT"
  ],
- "last_run": "2026-12-17T22:15:08.039872+00:00"
+ "last_run": "2026-12-18T13:00:08.051808+00:00"
 }
