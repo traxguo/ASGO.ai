@@ -390,8 +390,21 @@
    "ret_pct": -1.406,
    "pnl_usdt": -29.47,
    "size": 2096.066
+  },
+  {
+   "pair": "GALA/USDT:USDT",
+   "mode": "derin",
+   "hour": "2026-12-18T18:00:00+00:00",
+   "limit_price": 0.00104144,
+   "fill_time": "2026-12-18T19:00:00+00:00",
+   "entry": 0.00104144,
+   "exit_time": null,
+   "exit": null,
+   "ret_pct": null,
+   "pnl_usdt": null,
+   "size": 2090.172
   }
  ],
  "equity": 10450.86,
- "done_until": "2026-12-18T18:00:00+00:00"
+ "done_until": "2026-12-18T19:00:00+00:00"
 }
