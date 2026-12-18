@@ -4,12 +4,12 @@
  "base_usdt": 10000.0,
  "risk_per_trade": 0.0025,
  "fitil_risk_unit": 0.04,
- "last_event": "2026-12-14T14:00:00+00:00",
+ "last_event": "2026-12-18T19:00:00+00:00",
  "equity": 9978.43,
  "return_pct": -0.216,
  "max_dd_pct": 2.282,
  "trades_closed": 45,
- "trades_open": 0,
+ "trades_open": 1,
  "wins": 17,
  "by_strategy": {
   "Fitil": {
@@ -20,7 +20,7 @@
   },
   "Derin Fitil": {
    "closed": 8,
-   "open": 0,
+   "open": 1,
    "wins": 6,
    "pnl_usdt": 162.18
   },
@@ -229,6 +229,15 @@
    "eq": 9978.43
   }
  ],
- "open": [],
+ "open": [
+  {
+   "strategy": "Derin Fitil",
+   "symbol": "GALA",
+   "side": "long",
+   "entry_time": "2026-12-18T19:00:00+00:00",
+   "unit": "%",
+   "equity_at_entry": 9978.43
+  }
+ ],
  "note": "Sadece kayıtlı işlemler toplanır; emir yok. Açık işlemler kasaya kapanınca yazılır."
 }
