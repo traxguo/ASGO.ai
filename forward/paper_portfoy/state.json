@@ -4,13 +4,13 @@
  "base_usdt": 10000.0,
  "risk_per_trade": 0.0025,
  "fitil_risk_unit": 0.04,
- "last_event": "2026-12-18T19:15:00+00:00",
- "equity": 9942.03,
- "return_pct": -0.58,
+ "last_event": "2026-12-24T07:15:00+00:00",
+ "equity": 9944.57,
+ "return_pct": -0.554,
  "max_dd_pct": 2.282,
- "trades_closed": 46,
+ "trades_closed": 47,
  "trades_open": 0,
- "wins": 17,
+ "wins": 18,
  "by_strategy": {
   "Fitil": {
    "closed": 22,
@@ -19,10 +19,10 @@
    "pnl_usdt": -21.78
   },
   "Derin Fitil": {
-   "closed": 9,
+   "closed": 10,
    "open": 0,
-   "wins": 6,
-   "pnl_usdt": 125.78
+   "wins": 7,
+   "pnl_usdt": 128.32
   },
   "Dalga": {
    "closed": 0,
@@ -231,6 +231,10 @@
   {
    "t": "2026-12-18T19:15:00+00:00",
    "eq": 9942.03
+  },
+  {
+   "t": "2026-12-24T07:15:00+00:00",
+   "eq": 9944.57
   }
  ],
  "open": [],
