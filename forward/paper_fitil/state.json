@@ -424,13 +424,13 @@
    "limit_price": 0.019274,
    "fill_time": "2026-12-30T20:15:00+00:00",
    "entry": 0.019274,
-   "exit_time": null,
-   "exit": null,
-   "ret_pct": null,
-   "pnl_usdt": null,
+   "exit_time": "2026-12-30T23:30:00+00:00",
+   "exit": 0.02056,
+   "ret_pct": 6.542,
+   "pnl_usdt": 135.26,
    "size": 2067.46
   }
  ],
- "equity": 10337.3,
- "done_until": "2026-12-30T23:00:00+00:00"
+ "equity": 10472.56,
+ "done_until": "2026-12-31T00:00:00+00:00"
 }
