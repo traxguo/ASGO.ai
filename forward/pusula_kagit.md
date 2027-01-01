@@ -1,6 +1,6 @@
 # Pusula kâğıt takibi (para yok, emir yok)
 
-Güncelleme: 2026-12-31 10:07 UTC. Son veri mumu: 2026-12-30 20:00 UTC.
+Güncelleme: 2027-01-01 10:24 UTC. Son veri mumu: 2026-11-30 20:00 UTC.
 16 coin, en fazla 3 işlem, başlangıç 2026-10-01. Dondurulmuş `PusulaTrendLong` hiç değişmez; `PusulaV2` arka plan turlarında kabul edilen geliştirmeleri taşır.
 
 ## GUO'ya not
@@ -38,81 +38,81 @@ Güncelleme: 2026-12-31 10:07 UTC. Son veri mumu: 2026-12-30 20:00 UTC.
 ## Coinlerin şu anki durumu (son kapanmış 4 saatlik mum)
 
 BTC (4s): güçlü düşüş (-3/3).  
-Son günlük kapanış 48.052,4, günlük 50 ortalama 54.706,7, 90 günlük değişim %-43. Son 4 saatlik kapanış 49.979,7.  
+Son günlük kapanış 59.983,7, günlük 50 ortalama 70.197,7, 90 günlük değişim %-24. Son 4 saatlik kapanış 59.586,7.  
 Bitcoin puanı -3/3.  
 İşlem önermiyorum: düşüş trendinde bekliyorum (short tarafı testlerde kâr getirmedi).
 
 ETH (4s): güçlü düşüş (-3/3).  
-Son günlük kapanış 1.537,2, günlük 50 ortalama 1.667,0, 90 günlük değişim %-43. Son 4 saatlik kapanış 1.595,5.  
+Son günlük kapanış 1.655,5, günlük 50 ortalama 2.031,1, 90 günlük değişim %-33. Son 4 saatlik kapanış 1.664,9.  
 Bitcoin puanı -3/3.  
 İşlem önermiyorum: düşüş trendinde bekliyorum (short tarafı testlerde kâr getirmedi).
 
 SOL (4s): güçlü düşüş (-3/3).  
-Son günlük kapanış 59,34, günlük 50 ortalama 67,37, 90 günlük değişim %-50. Son 4 saatlik kapanış 60,39.  
+Son günlük kapanış 71,36, günlük 50 ortalama 85,12, 90 günlük değişim %-31. Son 4 saatlik kapanış 72,54.  
 Bitcoin puanı -3/3.  
 İşlem önermiyorum: düşüş trendinde bekliyorum (short tarafı testlerde kâr getirmedi).
 
 XRP (4s): güçlü düşüş (-3/3).  
-Son günlük kapanış 0,75, günlük 50 ortalama 0,8843, 90 günlük değişim %-50. Son 4 saatlik kapanış 0,7569.  
+Son günlük kapanış 0,9389, günlük 50 ortalama 1,112, 90 günlük değişim %-32. Son 4 saatlik kapanış 0,9428.  
 Bitcoin puanı -3/3.  
 İşlem önermiyorum: düşüş trendinde bekliyorum (short tarafı testlerde kâr getirmedi).
 
 BNB (4s): güçlü düşüş (-3/3).  
-Son günlük kapanış 457,20, günlük 50 ortalama 514,13, 90 günlük değişim %-41. Son 4 saatlik kapanış 464,06.  
+Son günlük kapanış 555,47, günlük 50 ortalama 642,40, 90 günlük değişim %-20. Son 4 saatlik kapanış 555,07.  
 Bitcoin puanı -3/3.  
 İşlem önermiyorum: düşüş trendinde bekliyorum (short tarafı testlerde kâr getirmedi).
 
 DOGE (4s): güçlü düşüş (-3/3).  
-Son günlük kapanış 0,04624, günlük 50 ortalama 0,05452, 90 günlük değişim %-51. Son 4 saatlik kapanış 0,04702.  
+Son günlük kapanış 0,05747, günlük 50 ortalama 0,06802, 90 günlük değişim %-31. Son 4 saatlik kapanış 0,05929.  
 Bitcoin puanı -3/3.  
 İşlem önermiyorum: düşüş trendinde bekliyorum (short tarafı testlerde kâr getirmedi).
 
 ADA (4s): güçlü düşüş (-3/3).  
-Son günlük kapanış 0,1227, günlük 50 ortalama 0,1427, 90 günlük değişim %-50. Son 4 saatlik kapanış 0,1266.  
+Son günlük kapanış 0,1441, günlük 50 ortalama 0,1773, 90 günlük değişim %-27. Son 4 saatlik kapanış 0,1473.  
 Bitcoin puanı -3/3.  
 İşlem önermiyorum: düşüş trendinde bekliyorum (short tarafı testlerde kâr getirmedi).
 
 LINK (4s): güçlü düşüş (-3/3).  
-Son günlük kapanış 7,404, günlük 50 ortalama 8,454, 90 günlük değişim %-48. Son 4 saatlik kapanış 7,632.  
+Son günlük kapanış 9,149, günlük 50 ortalama 10,34, 90 günlük değişim %-19. Son 4 saatlik kapanış 9,207.  
 Bitcoin puanı -3/3.  
 İşlem önermiyorum: düşüş trendinde bekliyorum (short tarafı testlerde kâr getirmedi).
 
 LTC (4s): güçlü düşüş (-3/3).  
-Son günlük kapanış 39,39, günlük 50 ortalama 43,2, 90 günlük değişim %-41. Son 4 saatlik kapanış 40,14.  
+Son günlük kapanış 43,63, günlük 50 ortalama 49,93, 90 günlük değişim %-10. Son 4 saatlik kapanış 43,87.  
 Bitcoin puanı -3/3.  
 İşlem önermiyorum: düşüş trendinde bekliyorum (short tarafı testlerde kâr getirmedi).
 
 DOT (4s): güçlü düşüş (-3/3).  
-Son günlük kapanış 0,5181, günlük 50 ortalama 0,6419, 90 günlük değişim %-58. Son 4 saatlik kapanış 0,5394.  
+Son günlük kapanış 0,6307, günlük 50 ortalama 0,846, 90 günlük değişim %-25. Son 4 saatlik kapanış 0,6603.  
 Bitcoin puanı -3/3.  
 İşlem önermiyorum: düşüş trendinde bekliyorum (short tarafı testlerde kâr getirmedi).
 
 AVAX (4s): güçlü düşüş (-3/3).  
-Son günlük kapanış 5,495, günlük 50 ortalama 6,431, 90 günlük değişim %-50. Son 4 saatlik kapanış 5,629.  
+Son günlük kapanış 6,388, günlük 50 ortalama 7,901, 90 günlük değişim %-12. Son 4 saatlik kapanış 6,583.  
 Bitcoin puanı -3/3.  
 İşlem önermiyorum: düşüş trendinde bekliyorum (short tarafı testlerde kâr getirmedi).
 
 TRX (4s): güçlü düşüş (-3/3).  
-Son günlük kapanış 0,2863, günlük 50 ortalama 0,2907, 90 günlük değişim %-15. Son 4 saatlik kapanış 0,2868.  
+Son günlük kapanış 0,2982, günlük 50 ortalama 0,316, 90 günlük değişim %-10. Son 4 saatlik kapanış 0,2927.  
 Bitcoin puanı -3/3.  
 İşlem önermiyorum: düşüş trendinde bekliyorum (short tarafı testlerde kâr getirmedi).
 
 ATOM (4s): güçlü düşüş (-3/3).  
-Son günlük kapanış 0,902, günlük 50 ortalama 1,101, 90 günlük değişim %-48. Son 4 saatlik kapanış 0,917.  
+Son günlük kapanış 1,159, günlük 50 ortalama 1,41, 90 günlük değişim %-21. Son 4 saatlik kapanış 1,186.  
 Bitcoin puanı -3/3.  
 İşlem önermiyorum: düşüş trendinde bekliyorum (short tarafı testlerde kâr getirmedi).
 
 BCH (4s): güçlü düşüş (-3/3).  
-Son günlük kapanış 179,02, günlük 50 ortalama 200,52, 90 günlük değişim %-42. Son 4 saatlik kapanış 185,62.  
+Son günlük kapanış 210,37, günlük 50 ortalama 237,97, 90 günlük değişim %-15. Son 4 saatlik kapanış 212,75.  
 Bitcoin puanı -3/3.  
 İşlem önermiyorum: düşüş trendinde bekliyorum (short tarafı testlerde kâr getirmedi).
 
 ETC (4s): güçlü düşüş (-3/3).  
-Son günlük kapanış 4,64, günlük 50 ortalama 5,388, 90 günlük değişim %-48. Son 4 saatlik kapanış 4,74.  
+Son günlük kapanış 5,725, günlük 50 ortalama 6,684, 90 günlük değişim %-21. Son 4 saatlik kapanış 5,76.  
 Bitcoin puanı -3/3.  
 İşlem önermiyorum: düşüş trendinde bekliyorum (short tarafı testlerde kâr getirmedi).
 
 XLM (4s): güçlü düşüş (-3/3).  
-Son günlük kapanış 0,1099, günlük 50 ortalama 0,1276, 90 günlük değişim %-51. Son 4 saatlik kapanış 0,1083.  
+Son günlük kapanış 0,122, günlük 50 ortalama 0,1521, 90 günlük değişim %-31. Son 4 saatlik kapanış 0,1242.  
 Bitcoin puanı -3/3.  
 İşlem önermiyorum: düşüş trendinde bekliyorum (short tarafı testlerde kâr getirmedi).
